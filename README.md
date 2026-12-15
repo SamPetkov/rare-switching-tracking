@@ -6,6 +6,20 @@ For channel error $\eta$, the paper gives the sharp nearly-Bayes coefficient $2/
 
 At fixed tolerance, the paper gives a sharp curve for symmetric sign-decoded counters. It also identifies the general optimum above a channel-dependent threshold. Below that threshold, the general optimum remains open.
 
+<!-- mathematical-illustration -->
+## Is that first 1 a glitch or a real switch?
+
+A sensor has reported zeros for a long time. A lone 1 arrives, then more zeros. Later the 1s keep coming. Try adding one for a 1 and subtracting one for a 0, stopping at either end of a short scale. Guess 1 whenever the count is zero or higher. A longer scale can absorb the glitch, but now it takes more evidence to change your mind.
+
+The paper asks how many states a tracker needs to approach the accuracy of a Bayesian filter that uses the entire observation history. When switches become rare and the allowed relative error above that benchmark then shrinks to zero, the paper gives the sharp leading state count, even for randomized trackers. At a fixed tolerance it solves the tradeoff for a class of symmetric counters. The general optimum remains open below a threshold set by the noise level.
+
+![One spurious 1 fools the three-state counter, while the seven-state counter ignores it and then responds later to a real switch.](docs/intuition/motion.gif)
+
+The highlighted mistakes come from one illustrative sequence with both counters starting at their lower limits.
+
+[Reproduce the animation](docs/intuition/make_motion.py)
+<!-- /mathematical-illustration -->
+
 ## Preprint
 
 [Samuil Petkov](https://orcid.org/0009-0009-9889-253X), École normale supérieure, Université PSL, Paris, France. [*State complexity of rare-switching tracking: universal bounds and sharp counter tradeoffs*](https://hexagonmath.org/abs/2611.00656v1). Hexagon 2611.00656v1, 19 November 2026. [PDF](https://hexagonmath.org/pdf/2611.00656v1) · [LaTeX](paper/main.tex)
