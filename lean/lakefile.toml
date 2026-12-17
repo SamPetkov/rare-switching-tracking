@@ -1,0 +1,16 @@
+name = "rare_switching_tracking"
+version = "0.1.0"
+defaultTargets = ["RareSwitchingTracking"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f"
+
+[[lean_lib]]
+name = "RareSwitchingTracking"

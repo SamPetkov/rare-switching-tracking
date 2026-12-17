@@ -1,5 +1,7 @@
 # Tracking a bit that rarely switches
 
+[Lean proofs](lean/) · [Scope and assumptions](lean/SCOPE.md) · [Axiom checks for 66 declarations](lean/VERIFICATION.md) · [Replay instructions](lean/REPLAY.md)
+
 How many memory states does a device need to approach the accuracy of a Bayesian filter? A hidden bit switches with probability $r$ at each update. The device sees a noisy observation, updates its finite state and then predicts the bit. It may use fresh random coins. The state must hold everything the device remembers.
 
 For channel error $\eta$, the paper gives the sharp nearly-Bayes coefficient $2/\log((1-\eta)/\eta)$ multiplying $\log(1/r)$ in the state budget. The order of limits matters. First let $r$ decrease to zero at a fixed relative error tolerance, then send the tolerance to zero.
@@ -56,7 +58,7 @@ For $\eta=0.3$ the threshold is approximately 0.533556. The calculation illustra
 | [Geometric interruption](checks/check_memory_discount.py) | 12 discounted passage and stationary occupation examples, with separate sign and MAP decoders |
 | [Cut balance](checks/check_memory_barrier.py) | 24 thresholds across 12 examples, including an inward acceptance probability of one in a million |
 
-The finite checks do not prove the asymptotic bounds or repeat the search over automata in the numerical remark. This repository contains no Lean formalization.
+The finite checks do not prove the asymptotic bounds or repeat the search over automata in the numerical remark.
 
 ## Source and reuse
 
